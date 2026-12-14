@@ -3,7 +3,7 @@
 
 package:
   name: r-berryfunctions
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a0f1d191622cc14c68e65100ed0e276975eb9960c8cdd4db18f18d167235df51
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
